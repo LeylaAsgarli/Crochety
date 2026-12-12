@@ -57,3 +57,229 @@ footer a { color: #fff9f7; }
 @media (max-width: 700px) {
   .topbar nav { background: #f3ccd3; }
 }
+
+@media (max-width: 640px) {
+  .hero {
+    height: auto;
+    min-height: 0;
+    padding: 48px 20px;
+    display: flex;
+    align-items: center;
+  }
+
+  .hero:after {
+    background: linear-gradient(90deg, rgba(76, 47, 56, .64) 0%, rgba(136, 76, 88, .44) 70%, rgba(136, 76, 88, .12) 100%) !important;
+  }
+
+  .hero-card {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    transform: none;
+  }
+
+  .season-grid,
+  .featured-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .season-grid .product-art,
+  .featured-grid .product-art {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .season-card {
+    padding: 8px;
+    min-width: 0;
+  }
+
+  .season-card h3 {
+    font-size: 12px;
+    line-height: 1.35;
+    margin: 8px 2px;
+  }
+
+  .season-card > div:last-child button {
+    width: 32px;
+    height: 32px;
+  }
+
+  .featured-grid .product-info {
+    padding: 10px;
+  }
+
+  .featured-grid .product-info h3 {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+
+  .featured-grid .product-info p {
+    font-size: 10px;
+  }
+
+  .featured-grid .price-row {
+    gap: 6px;
+  }
+
+  .featured-grid .price-row strong {
+    font-size: 15px;
+  }
+
+  .featured-grid .add-button {
+    flex: 0 0 auto;
+    gap: 4px;
+    padding: 8px;
+    white-space: nowrap;
+    font-size: 0;
+  }
+
+  .featured-grid .add-button::before {
+    content: "+ Cart";
+    font-size: 9px;
+  }
+
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .catalog-grid .product-art {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .catalog-grid .product-info {
+    padding: 10px;
+  }
+
+  .catalog-grid .product-info h3 {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+
+  .catalog-grid .product-info p {
+    font-size: 10px;
+  }
+
+  .catalog-grid .price-row {
+    gap: 6px;
+    align-items: center;
+  }
+
+  .catalog-grid .price-row strong {
+    font-size: 15px;
+  }
+
+  .catalog-grid .add-button {
+    flex: 0 0 auto;
+    gap: 4px;
+    padding: 8px;
+    white-space: nowrap;
+    font-size: 0;
+  }
+
+  .catalog-grid .add-button::before {
+    content: "+ Cart";
+    font-size: 9px;
+  }
+
+  .story-section {
+    min-height: 0;
+    gap: 18px;
+    padding: 32px 20px 24px;
+  }
+
+  .story-photo {
+    height: auto;
+  }
+
+  .portrait-photo {
+    width: min(200px, 70vw);
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 16px;
+    object-fit: cover;
+  }
+
+  .story-card {
+    padding: 24px 20px;
+  }
+
+  .story-card h1 {
+    font-size: 30px;
+    margin: 8px 0 14px;
+  }
+
+  .story-card p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .values {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 24px 20px;
+  }
+
+  .values article {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr);
+    column-gap: 12px;
+    align-items: center;
+    min-height: 0;
+    padding: 16px;
+    text-align: left;
+  }
+
+  .values article span {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .values article h3 {
+    grid-column: 2;
+    margin: 0;
+  }
+
+  .values article p {
+    grid-column: 2;
+    margin: 4px 0 0;
+  }
+
+  .about-cta {
+    padding: 40px 20px;
+  }
+
+  .about-cta h2 {
+    font-size: 26px;
+    margin: 0 0 12px;
+  }
+
+  footer {
+    min-height: 0;
+    gap: 16px;
+    padding: 40px 20px;
+  }
+
+  .cart-fab {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .cart-fab > svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .cart-fab b {
+    width: 22px;
+    height: 22px;
+  }
+}
