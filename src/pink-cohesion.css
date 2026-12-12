@@ -33,6 +33,27 @@ footer a { color: #fff9f7; }
 .copy-button { background: #a75e69; }
 .cart-fab { background: #a75e69; }
 
+.catalog-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  color: #8d6a70;
+  background: #fff8f3;
+  font-size: 11px;
+}
+.catalog-loading span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #bd7881;
+  animation: catalogue-pulse 1s ease-in-out infinite alternate;
+}
+@keyframes catalogue-pulse {
+  to { opacity: .35; }
+}
+
 @media (max-width: 700px) {
   .topbar nav { background: #f3ccd3; }
 }
